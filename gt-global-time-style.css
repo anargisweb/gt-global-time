@@ -1,0 +1,53 @@
+.gt-city-container {
+    box-sizing: border-box;
+    max-width: 100%;
+    padding: 0.875rem 1rem;
+    border: 1px solid rgba(15, 23, 42, 0.12);
+    border-radius: 0.75rem;
+    line-height: 1.5;
+}
+
+.gt-city-container.horizontal {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem 1.5rem;
+}
+
+.gt-city-container.vertical {
+    display: flex;
+    flex-direction: column;
+    gap: 0.625rem;
+    width: fit-content;
+}
+
+.gt-city-container .gt-city-time {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-width: 0;
+    max-width: 100%;
+    margin: 0;
+}
+
+.gt-city-container .gt-city-flag {
+    display: block;
+    flex: 0 0 auto;
+    width: 1.25rem;
+    height: 1.25rem;
+    margin: 0;
+    border-radius: 0.125rem;
+    object-fit: contain;
+}
+
+.gt-city-container .gt-town-name {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.gt-city-container .gt-time {
+    flex-shrink: 0;
+    margin-inline-start: auto;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
